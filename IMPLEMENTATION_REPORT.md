@@ -1,0 +1,31 @@
+# Nexynta.com implementation report
+
+## Scope delivered
+
+The static GitHub Pages site was reworked around small-business acquisition. The homepage now has outcome-led messaging, prominent Free Website Audit and Book a Consultation CTAs, six services, website pricing, recurring SEO and maintenance offers, a labelled portfolio, team representation, FAQ, contact forms and industry-specific landing pages.
+
+Supporting SEO and trust work includes page titles, descriptions, canonical URLs, Open Graph tags, JSON-LD for the homepage, robots.txt, sitemap.xml, About, Privacy and Terms pages. Privacy and Terms are explicitly marked as drafts requiring human legal review.
+
+## Integration configuration
+
+- `script.js` contains public configuration only.
+- `NEXYNTA_CONFIG.formEndpoint` is blank by default. The forms use an email fallback until a compatible provider endpoint is configured. Add the provider endpoint after selecting and approving the provider; no secret belongs in frontend code.
+- `NEXYNTA_CONFIG.bookingUrl` currently uses a placeholder Cal.com URL and must be replaced with the approved booking URL.
+- Analytics is disabled by default. Enable only after choosing a consent-compliant setup for the intended markets.
+
+## Verification performed
+
+- Confirmed the repository remains dependency-free and GitHub Pages compatible.
+- Confirmed no API keys, credentials or private tokens were added.
+- Confirmed all internal page links in the new navigation, footer and sitemap have corresponding files.
+- Confirmed contact addresses use `nishtha@nexynta.com`.
+- `node --check script.js` should be run before deployment.
+- `git diff --check` should be run before deployment.
+
+## Not completed / requires human input
+
+- No deployment was performed, per instruction.
+- External form provider, booking URL and analytics configuration are not known, so these remain configurable placeholders.
+- Legal copy is not legal advice and requires review.
+- No testimonials, client logos, employee claims, statistics or unverified achievements were added.
+- Real-device performance, accessibility and Core Web Vitals audits require a browser-based production check.
