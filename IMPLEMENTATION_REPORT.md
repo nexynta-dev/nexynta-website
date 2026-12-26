@@ -4,6 +4,8 @@
 
 The static GitHub Pages site was reworked around small-business acquisition. The homepage now has outcome-led messaging, prominent Free Website Audit and Book a Consultation CTAs, six services, website pricing, recurring SEO and maintenance offers, a labelled portfolio, team representation, FAQ, contact forms and industry-specific landing pages.
 
+The shared UI has also been standardised for a more established consulting-company feel: a 1280px content grid, Inter-first typography with Manrope headings, 16px body copy, consistent spacing and control sizing, restrained 8px radii, reduced animation, stronger focus states and responsive desktop/tablet/mobile rules.
+
 Supporting SEO and trust work includes page titles, descriptions, canonical URLs, Open Graph tags, JSON-LD for the homepage, robots.txt, sitemap.xml, About, Privacy and Terms pages. Privacy and Terms are explicitly marked as drafts requiring human legal review.
 
 ## Integration configuration
