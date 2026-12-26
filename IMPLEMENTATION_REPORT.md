@@ -10,7 +10,7 @@ Supporting SEO and trust work includes page titles, descriptions, canonical URLs
 
 - `script.js` contains public configuration only.
 - `NEXYNTA_CONFIG.formEndpoint` is blank by default. The forms use an email fallback until a compatible provider endpoint is configured. Add the provider endpoint after selecting and approving the provider; no secret belongs in frontend code.
-- `NEXYNTA_CONFIG.bookingUrl` currently uses a placeholder Cal.com URL and must be replaced with the approved booking URL.
+- `NEXYNTA_CONFIG.bookingUrl` currently opens a pre-addressed email to Nishtha so the CTA works without an unverified booking provider. Replace it with the approved scheduling URL when one is available.
 - Analytics is disabled by default. Enable only after choosing a consent-compliant setup for the intended markets.
 
 ## Verification performed

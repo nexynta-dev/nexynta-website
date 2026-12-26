@@ -1,6 +1,6 @@
 /* Public configuration only. Never place API keys or private credentials here. */
 const NEXYNTA_CONFIG = {
-  bookingUrl: 'https://cal.com/nexynta/consultation',
+  bookingUrl: 'mailto:nishtha@nexynta.com?subject=Book%20a%20consultation',
   formEndpoint: '', // Add a provider endpoint, e.g. Formspree, before production launch.
   analytics: { enabled: false, measurementId: '' }
 };
